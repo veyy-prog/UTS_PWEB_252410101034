@@ -1,6 +1,6 @@
 # FASVOTE x KPUM - UTS Pemrograman Web 2026
 
-Aplikasi web informasi PEMIRA (Pemilihan Umum Raya) Universitas Jember untuk pemilihan ketua dan wakil ketua BEM Universitas Jember, diselenggarakan oleh KPUM (Komisi Pemilihan Umum Mahasiswa) Universitas Jember. Dibuat dengan Laravel murni (MVC + Blade, tanpa database dan tanpa starter kit).
+Ini merupakan web informasi PEMIRA (Pemilihan Umum Raya) Universitas Jember untuk pemilihan ketua dan wakil ketua BEM Universitas Jember, yang diselenggarakan oleh KPUM (Komisi Pemilihan Umum Mahasiswa) Universitas Jember. Dibuat dengan Laravel (MVC + Blade, tanpa database dan tanpa starter kit).
 
 ## Fitur
 - Login simulasi, username diteruskan ke Dashboard, Informasi Pemira, dan Profil lewat request parameter
@@ -25,4 +25,11 @@ php artisan serve
 ```
 
 ## Screenshot
-(tambahkan screenshot login, dashboard, informasi pemira, dan profil di sini)
+<img width="286" height="263" alt="image" src="https://github.com/user-attachments/assets/b7ce583b-7b58-49fa-9943-d114ba67ad81" />
+<img width="299" height="390" alt="image" src="https://github.com/user-attachments/assets/21f6bea8-e351-4d0a-a512-7445afae5313" />
+<img width="297" height="439" alt="image" src="https://github.com/user-attachments/assets/e8319c48-0cfa-4d7f-bac7-5b4173500951" />
+<img width="293" height="433" alt="image" src="https://github.com/user-attachments/assets/d002ac59-3784-463a-9079-b2ad083d95a6" />
+<img width="474" height="131" alt="image" src="https://github.com/user-attachments/assets/e8d11186-9039-4e68-8f38-e4710bbfd339" />
+
+
+
